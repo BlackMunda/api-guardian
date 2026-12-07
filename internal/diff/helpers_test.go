@@ -1,4 +1,4 @@
-git pullpackage diff
+package diff
 
 import (
 	"reflect"
