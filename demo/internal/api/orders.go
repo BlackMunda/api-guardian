@@ -19,7 +19,6 @@ type Order struct {
 	UserID   int    `json:"userId" doc:"The user who placed the order" example:"1"`
 	Product  string `json:"product" doc:"What was ordered" example:"keyboard"`
 	Quantity int    `json:"quantity" doc:"How many" example:"2"`
-	Note     string `json:"note,omitempty" doc:"Optional delivery note"`
 }
 
 // NewOrder is the request body for placing an order.
