@@ -26,7 +26,7 @@ type Order struct {
 type NewOrder struct {
 	UserID   int    `json:"userId" minimum:"1" doc:"The user placing the order"`
 	Product  string `json:"product" minLength:"1" doc:"What to order"`
-	Quantity int    `json:"quantity" minimum:"1" doc:"How many"`
+	Quantity string    `json:"quantity" minimum:"1" doc:"How many"`
 	Note     string `json:"note,omitempty" doc:"Optional delivery note"`
 }
 
