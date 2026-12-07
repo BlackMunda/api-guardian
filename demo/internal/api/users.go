@@ -18,7 +18,7 @@ type User struct {
 	ID    int    `json:"id" doc:"Unique user ID" example:"1"`
 	Name  string `json:"name" doc:"Display name" example:"Ada Lovelace"`
 	Email string `json:"email" doc:"Contact email" example:"ada@example.com"`
-	Age   int    `json:"age,omitempty" doc:"Age in years, if the user chose to share it"`
+	Age   string    `json:"age,omitempty" doc:"Age in years, if the user chose to share it"`
 }
 
 // NewUser is the request body for creating a user.
